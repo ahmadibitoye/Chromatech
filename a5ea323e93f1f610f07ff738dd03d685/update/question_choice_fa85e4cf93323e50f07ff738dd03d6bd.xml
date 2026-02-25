@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <misc>0</misc>
+        <order>150</order>
+        <published_ref/>
+        <question display_value="Sub-category cable">37d2ad2393b63290f07ff738dd03d65f</question>
+        <rec_misc>0</rec_misc>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 20:19:46</sys_created_on>
+        <sys_id>fa85e4cf93323e50f07ff738dd03d6bd</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>UTP Cable</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>question_choice_fa85e4cf93323e50f07ff738dd03d6bd</sys_update_name>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-02-07 14:05:06</sys_updated_on>
+        <text>UTP Cable</text>
+        <value>UTP Cable</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=fa85e4cf93323e50f07ff738dd03d6bd"/>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>misc</field>
+        <id>fa85e4cf93323e50f07ff738dd03d6bd</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 20:19:46</sys_created_on>
+        <sys_id>599568cf93323e50f07ff738dd03d622</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-05 20:19:46</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>rec_misc</field>
+        <id>fa85e4cf93323e50f07ff738dd03d6bd</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 20:19:46</sys_created_on>
+        <sys_id>119568cf93323e50f07ff738dd03d622</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-05 20:19:46</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
+</record_update>

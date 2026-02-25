@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_template">
+    <sys_template action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <global>false</global>
+        <group/>
+        <groups/>
+        <link_element/>
+        <name>Sample ticket 2</name>
+        <next/>
+        <next_child/>
+        <roles/>
+        <short_description/>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>sys_template</sys_class_name>
+        <sys_created_by>ahmad.ibitoye</sys_created_by>
+        <sys_created_on>2026-01-18 18:58:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5ca5e701936ef250f07ff738dd03d66b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sample ticket 2</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>sys_template_5ca5e701936ef250f07ff738dd03d66b</sys_update_name>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-01-18 18:58:49</sys_updated_on>
+        <table>x_1886833_chromate_chromatech_customer_queries</table>
+        <template>x_requester=a8f98bb0eb32010045e1a5115206fe3a^product=623c159693923214f07ff738dd03d6eb^issue_category=firmware issue^contact_type=walk-in^place=25ab89a60a0a0bb300c97e6b6e0361d3^short_description=Faulty fan^description=User is dissatisfied please treat as urgent^EQ</template>
+        <user display_value="Ahmad Ibitoye">f710a3729379f610f07ff738dd03d602</user>
+        <view/>
+    </sys_template>
+</record_update>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_theme_asset">
+    <sys_ux_theme_asset action="INSERT_OR_UPDATE">
+        <category>image</category>
+        <name>Chromatech logo (4)</name>
+        <sys_class_name>sys_ux_theme_asset</sys_class_name>
+        <sys_created_by>akinroyebi.ayomide</sys_created_by>
+        <sys_created_on>2025-12-19 18:37:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>aae1812b93b13e10f07ff738dd03d61b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Chromatech logo (4)</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>sys_ux_theme_asset_aae1812b93b13e10f07ff738dd03d61b</sys_update_name>
+        <sys_updated_by>akinroyebi.ayomide</sys_updated_by>
+        <sys_updated_on>2025-12-30 13:06:51</sys_updated_on>
+    </sys_ux_theme_asset>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/png</content_type>
+        <file_name>Chromatech logo (4).png</file_name>
+        <hash>0fec437e12fe29eda8a01f2567579c435409cf5f1a2cecbdd23906423a47ee50</hash>
+        <image_height>50</image_height>
+        <image_width>172</image_width>
+        <size_bytes>5001</size_bytes>
+        <size_compressed>4921</size_compressed>
+        <state>available</state>
+        <sys_created_by>akinroyebi.ayomide</sys_created_by>
+        <sys_created_on>2025-12-30 13:06:51</sys_created_on>
+        <sys_id>feaf540393cab690f07ff738dd03d60c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>akinroyebi.ayomide</sys_updated_by>
+        <sys_updated_on>2025-12-30 13:06:52</sys_updated_on>
+        <table_name>sys_ux_theme_asset</table_name>
+        <table_sys_id>aae1812b93b13e10f07ff738dd03d61b</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="Chromatech logo (4).png" sys_id="feaf540393cab690f07ff738dd03d60c">feaf540393cab690f07ff738dd03d60c</sys_attachment>
+        <sys_created_by>akinroyebi.ayomide</sys_created_by>
+        <sys_created_on>2025-12-30 13:06:51</sys_created_on>
+        <sys_id>b2af540393cab690f07ff738dd03d60d</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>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</data>
+        <length>6548</length>
+        <position>1</position>
+        <sys_attachment display_value="Chromatech logo (4).png" sys_id="feaf540393cab690f07ff738dd03d60c">feaf540393cab690f07ff738dd03d60c</sys_attachment>
+        <sys_created_by>akinroyebi.ayomide</sys_created_by>
+        <sys_created_on>2025-12-30 13:06:51</sys_created_on>
+        <sys_id>76af540393cab690f07ff738dd03d60d</sys_id>
+    </sys_attachment_doc>
+</record_update>

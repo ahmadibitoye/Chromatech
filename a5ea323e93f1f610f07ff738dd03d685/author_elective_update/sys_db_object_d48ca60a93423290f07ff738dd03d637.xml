@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="DELETE">
+        <access>public</access>
+        <actions_access>false</actions_access>
+        <alter_access>false</alter_access>
+        <caller_access/>
+        <client_scripts_access>false</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>false</create_access>
+        <create_access_controls>true</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_df_table>false</is_df_table>
+        <is_extendable>false</is_extendable>
+        <label>Chromatech products</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>x_1886833_chromate_chromatech_products</name>
+        <number_ref/>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class/>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>doreen.ijomah</sys_created_by>
+        <sys_created_on>2025-12-27 20:48:15</sys_created_on>
+        <sys_id>d48ca60a93423290f07ff738dd03d637</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Chromatech products</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>sys_db_object_d48ca60a93423290f07ff738dd03d637</sys_update_name>
+        <sys_updated_by>doreen.ijomah</sys_updated_by>
+        <sys_updated_on>2025-12-27 20:48:15</sys_updated_on>
+        <update_access>false</update_access>
+        <user_role display_value="x_1886833_chromate.chromatech_customer_queries_user" name="x_1886833_chromate.chromatech_customer_queries_user">19d39975930a7e50f07ff738dd03d6f3</user_role>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</application>
+        <file_path/>
+        <instance_id>ae0b2cc02b93e2142fdcfcd2ce91bf59</instance_id>
+        <instance_name>dev353628</instance_name>
+        <name>sys_db_object_d48ca60a93423290f07ff738dd03d637</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access>public</access><actions_access>false</actions_access><alter_access>false</alter_access><caller_access/><client_scripts_access>false</client_scripts_access><configuration_access>false</configuration_access><create_access>false</create_access><create_access_controls>true</create_access_controls><delete_access>false</delete_access><filter_extension/><is_df_table>false</is_df_table><is_extendable>false</is_extendable><label>Chromatech products</label><live_feed_enabled>false</live_feed_enabled><name>x_1886833_chromate_chromatech_products</name><number_ref/><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class/><sys_class_name>sys_db_object</sys_class_name><sys_created_by>doreen.ijomah</sys_created_by><sys_created_on>2025-12-27 20:48:15</sys_created_on><sys_id>d48ca60a93423290f07ff738dd03d637</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Chromatech products</sys_name><sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package><sys_policy/><sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope><sys_update_name>sys_db_object_d48ca60a93423290f07ff738dd03d637</sys_update_name><sys_updated_by>doreen.ijomah</sys_updated_by><sys_updated_on>2025-12-27 20:48:15</sys_updated_on><update_access>false</update_access><user_role display_value="x_1886833_chromate.chromatech_customer_queries_user" name="x_1886833_chromate.chromatech_customer_queries_user">19d39975930a7e50f07ff738dd03d6f3</user_role><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+        <payload_hash>997271172</payload_hash>
+        <record_name>Chromatech products</record_name>
+        <reverted_from/>
+        <source>bcad3e3f93ca7e90f07ff738dd03d6ae</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>doreen.ijomah</sys_created_by>
+        <sys_created_on>2025-12-27 20:48:17</sys_created_on>
+        <sys_id>bc8cee4a93423290f07ff738dd03d6c9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_recorded_at>19b6191b3910000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-02 08:49:57</sys_updated_on>
+        <type>Table</type>
+        <update_guid>7c8cee4ad0423290239f37b3607525c8</update_guid>
+        <update_guid_history>7c8cee4ad0423290239f37b3607525c8:997271172</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>doreen.ijomah</sys_created_by>
+        <sys_created_on>2025-12-27 21:25:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_db_object">sys_db_object</sys_db_object>
+        <sys_id>06bf9edaeff5497b80864e118bbcf429</sys_id>
+        <sys_metadata>d48ca60a93423290f07ff738dd03d637</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Chromatech products</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_scope_delete display_value="">632196e0a42a40e09fb31b4e8390b124</sys_scope_delete>
+        <sys_update_name>sys_db_object_d48ca60a93423290f07ff738dd03d637</sys_update_name>
+        <sys_update_version display_value="sys_db_object_d48ca60a93423290f07ff738dd03d637">bc8cee4a93423290f07ff738dd03d6c9</sys_update_version>
+        <sys_updated_by>doreen.ijomah</sys_updated_by>
+        <sys_updated_on>2025-12-27 21:25:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>310</order>
+        <published_ref/>
+        <question display_value="Hub Sub-category">3eda6d6393f63290f07ff738dd03d6ff</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 20:30:45</sys_created_on>
+        <sys_id>0ee7240793723e50f07ff738dd03d63f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Passive</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>question_choice_0ee7240793723e50f07ff738dd03d63f</sys_update_name>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-02-07 14:41:39</sys_updated_on>
+        <text>Passive</text>
+        <value>Passive</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=0ee7240793723e50f07ff738dd03d63f"/>
+</record_update>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="04a3d1bd93c67e50f07ff738dd03d6bb" extends="task" label="ChromaTech Customer Queries" max_length="40" name="x_1886833_chromate_chromatech_customer_queries" type="collection">
+        <element choice="1" label="Issue Category" max_length="40" name="issue_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Firmware Issue" sequence="1" value="firmware issue"/>
+                <element inactive_on_update="false" label="Hardware Issue" sequence="0" value="hardware issue"/>
+            </choice>
+        </element>
+        <element label="Phone" max_length="10" name="phone" type="string"/>
+        <element choice="1" label="Issue State" max_length="40" name="issue_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="New" sequence="0" value="new"/>
+                <element inactive_on_update="false" label="On Hold" sequence="2" value="on hold"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in progress"/>
+                <element inactive_on_update="false" label="Closed" sequence="3" value="closed"/>
+            </choice>
+        </element>
+        <element label="VIP Query" max_length="40" name="x_vip_query" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Requester" max_length="32" name="x_requester" reference="sys_user" type="reference"/>
+        <element label="Product" max_length="32" name="product" reference="x_1886833_chromate_chromatech_sold_products" type="reference"/>
+        <element label="Email" max_length="16" name="email" type="string"/>
+        <element choice="1" label="On Hold Reason" max_length="40" name="on_hold_reason" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Awaiting Caller" sequence="0" value="awaiting caller"/>
+                <element inactive_on_update="false" label="Awaiting Vendor" sequence="1" value="awaiting vendor"/>
+            </choice>
+        </element>
+        <element label="Place" max_length="32" name="place" reference="cmn_location" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="First reported on" max_length="40" name="x_first_reported_on" type="glide_date_time"/>
+    </element>
+</database>

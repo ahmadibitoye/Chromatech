@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="item_option_new_set">
+    <item_option_new_set action="INSERT_OR_UPDATE">
+        <create_roles/>
+        <description/>
+        <display_title>false</display_title>
+        <internal_name>request_detatails</internal_name>
+        <layout>normal</layout>
+        <name/>
+        <order>100</order>
+        <read_roles/>
+        <set_attributes/>
+        <sys_class_name>item_option_new_set</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 19:23:54</sys_created_on>
+        <sys_id>d188508f93befa50f07ff738dd03d65c</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>Request Detatails </sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>item_option_new_set_d188508f93befa50f07ff738dd03d65c</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-02-07 18:24:54</sys_updated_on>
+        <title>Request Detatails </title>
+        <type>one_to_one</type>
+        <version>11</version>
+        <write_roles/>
+    </item_option_new_set>
+</record_update>

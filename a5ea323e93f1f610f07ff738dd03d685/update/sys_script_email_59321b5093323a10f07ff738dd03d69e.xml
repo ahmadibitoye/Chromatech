@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>Requester Script</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript(current, template, email, email_action, event) {
+
+    // Safety check
+    if (!current.x_requester) {
+        return;
+    }
+
+    var gr = new GlideRecord('x_1886833_chromate_chromatech_customer_queries');
+    gr.addQuery('x_requester', current.x_requester);
+    gr.addQuery('sys_id', '!=', current.sys_id); // exclude current record
+    gr.query();
+
+    if (!gr.hasNext()) {
+        template.print('<p>No previous requests found.</p>');
+        return;
+    }
+
+    template.print('<table border="1" cellpadding="5" cellspacing="0">');
+    template.print('<tr>');
+    template.print('<th>Query Number</th>');
+    template.print('<th>Product</th>');
+    template.print('<th>Priority</th>');
+    template.print('<th>Status</th>');
+    template.print('</tr>');
+
+    while (gr.next()) {
+        template.print('<tr>');
+        template.print('<td>' + gr.number + '</td>');
+        template.print('<td>' + gr.product.getDisplayValue() + '</td>');
+        template.print('<td>' + gr.priority.getDisplayValue() + '</td>');
+        template.print('<td>' + gr.state.getDisplayValue() + '</td>');
+        template.print('</tr>');
+    }
+
+    template.print('</table>');
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>akinroyebi.ayomide</sys_created_by>
+        <sys_created_on>2026-01-28 19:54:35</sys_created_on>
+        <sys_id>59321b5093323a10f07ff738dd03d69e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Requester Script</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>sys_script_email_59321b5093323a10f07ff738dd03d69e</sys_update_name>
+        <sys_updated_by>akinroyebi.ayomide</sys_updated_by>
+        <sys_updated_on>2026-01-28 20:01:37</sys_updated_on>
+    </sys_script_email>
+</record_update>

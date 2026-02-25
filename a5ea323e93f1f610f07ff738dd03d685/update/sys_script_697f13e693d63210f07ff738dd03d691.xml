@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1886833_chromate_chromatech_sold_products</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>prevent changes</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	// Add your code here
+     if (current.is_extended_warranty !== undefined && current.warranty_extending_date !== undefined) {        
+        if (!current.is_extended_warranty) {            
+            if (current.warranty_extending_date != previous.warranty_extending_date) {               
+                gs.addErrorMessage('Changes not allowed when "Is Extended Warranty" is false');                
+                current.warranty_extending_date = previous.warranty_extending_date;            
+                current.setAbortAction(true);
+            }
+        }}
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>ahmad.ibitoye</sys_created_by>
+        <sys_created_on>2026-01-11 00:05:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>697f13e693d63210f07ff738dd03d691</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_name>prevent changes</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>sys_script_697f13e693d63210f07ff738dd03d691</sys_update_name>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-01-11 00:56:13</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=697f13e693d63210f07ff738dd03d691"/>
+</record_update>

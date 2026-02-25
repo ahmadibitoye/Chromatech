@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>330</order>
+        <published_ref/>
+        <question display_value="STP Sub-Sub Category">527861eb93b63290f07ff738dd03d6a8</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-05 20:41:48</sys_created_on>
+        <sys_id>29f9640b93723e50f07ff738dd03d6c3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>d-link-stp 4-pair</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>question_choice_29f9640b93723e50f07ff738dd03d6c3</sys_update_name>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-02-07 14:29:46</sys_updated_on>
+        <text>d-link-stp 4-pair</text>
+        <value>d-link-stp 4-pair</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=29f9640b93723e50f07ff738dd03d6c3"/>
+</record_update>

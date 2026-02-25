@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_data_policy2">
+    <sys_data_policy2 action="DELETE">
+        <active>false</active>
+        <apply_import_set>true</apply_import_set>
+        <apply_soap>true</apply_soap>
+        <conditions table="x_1886833_chromate_chromatech_sold_products">is_extended_warranty=false^warranty_extending_dateISNOTEMPTY^EQ<item endquery="false" field="is_extended_warranty" goto="false" newquery="false" operator="=" or="false" value="false"/>
+            <item endquery="false" field="warranty_extending_date" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </conditions>
+        <description/>
+        <enforce_ui>false</enforce_ui>
+        <inherit>false</inherit>
+        <model_id/>
+        <model_table>x_1886833_chromate_chromatech_sold_products</model_table>
+        <reverse_if_false>true</reverse_if_false>
+        <short_description> make "warranty extended date" read only, when "is extended warranty" is false, </short_description>
+        <sys_class_name>sys_data_policy2</sys_class_name>
+        <sys_created_by>akinroyebi.ayomide</sys_created_by>
+        <sys_created_on>2026-01-07 19:34:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ba544ba193d2fad0f07ff738dd03d6b3</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name> make "warranty extended date" read only, when "is extended warranty" is false, </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>sys_data_policy2_ba544ba193d2fad0f07ff738dd03d6b3</sys_update_name>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-01-10 23:42:29</sys_updated_on>
+    </sys_data_policy2>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</application>
+        <file_path/>
+        <instance_id>ae0b2cc02b93e2142fdcfcd2ce91bf59</instance_id>
+        <instance_name>dev353628</instance_name>
+        <name>sys_data_policy2_ba544ba193d2fad0f07ff738dd03d6b3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_data_policy2"><sys_data_policy2 action="INSERT_OR_UPDATE"><active>false</active><apply_import_set>true</apply_import_set><apply_soap>true</apply_soap><conditions table="x_1886833_chromate_chromatech_sold_products">is_extended_warranty=false^warranty_extending_dateISNOTEMPTY^EQ<item endquery="false" field="is_extended_warranty" goto="false" newquery="false" operator="=" or="false" value="false"/><item endquery="false" field="warranty_extending_date" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></conditions><description/><enforce_ui>false</enforce_ui><inherit>false</inherit><model_id/><model_table>x_1886833_chromate_chromatech_sold_products</model_table><reverse_if_false>true</reverse_if_false><short_description> make "warranty extended date" read only, when "is extended warranty" is false, </short_description><sys_class_name>sys_data_policy2</sys_class_name><sys_created_by>akinroyebi.ayomide</sys_created_by><sys_created_on>2026-01-07 19:34:19</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ba544ba193d2fad0f07ff738dd03d6b3</sys_id><sys_mod_count>9</sys_mod_count><sys_name> make "warranty extended date" read only, when "is extended warranty" is false, </sys_name><sys_overrides/><sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package><sys_policy/><sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope><sys_update_name>sys_data_policy2_ba544ba193d2fad0f07ff738dd03d6b3</sys_update_name><sys_updated_by>ahmad.ibitoye</sys_updated_by><sys_updated_on>2026-01-10 23:42:29</sys_updated_on></sys_data_policy2></record_update>]]></payload>
+        <payload_hash>-1895284616</payload_hash>
+        <record_name> make "warranty extended date" read only, when "is extended warranty" is false, </record_name>
+        <reverted_from/>
+        <source>76418251931e3ad0f07ff738dd03d653</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ahmad.ibitoye</sys_created_by>
+        <sys_created_on>2026-01-10 23:42:29</sys_created_on>
+        <sys_id>01aadb2693963210f07ff738dd03d615</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19baa4a36bb0000001</sys_recorded_at>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-01-10 23:42:29</sys_updated_on>
+        <type>Data Policy</type>
+        <update_guid>4daadb2623963210c3a3b05637370f13</update_guid>
+        <update_guid_history>4daadb2623963210c3a3b05637370f13:-1895284616,77d6d7662a9632107a67276d8d423e2c:1419668697,51265b263d963210f994e360332dae4c:1716345424,b5501366665632103c11335f16288db0:1274956647,d9af07a65b563210dd8dd5fc2fbb15f9:-1564040120,4a6fcb66f6563210c6e9bcf87adbc5ae:1274956647,453cd1963a92321496026e2027a66cb2:1579575332,8a6bd916ff9232147b62004208df7038:1768534341,7125832544d2fad0a60708c4b72b271f:1716345424,a015cfe18bd2fad03a4955d4657f4e74:-330637907</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ahmad.ibitoye</sys_created_by>
+        <sys_created_on>2026-01-11 00:26:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_data_policy2">sys_data_policy2</sys_db_object>
+        <sys_id>7598aeba1dbe470089de2b2772289a90</sys_id>
+        <sys_metadata>ba544ba193d2fad0f07ff738dd03d6b3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name> make "warranty extended date" read only, when "is extended warranty" is false, </sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_parent display_value="ChromaTech Sold Products">81e42a4a93023290f07ff738dd03d631</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_scope_delete display_value="">632196e0a42a40e09fb31b4e8390b124</sys_scope_delete>
+        <sys_update_name>sys_data_policy2_ba544ba193d2fad0f07ff738dd03d6b3</sys_update_name>
+        <sys_update_version display_value="sys_data_policy2_ba544ba193d2fad0f07ff738dd03d6b3">01aadb2693963210f07ff738dd03d615</sys_update_version>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-01-11 00:26:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

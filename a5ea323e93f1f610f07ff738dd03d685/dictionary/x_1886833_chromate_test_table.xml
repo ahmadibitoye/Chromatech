@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8bee09f993c67e50f07ff738dd03d613" label="Test Table" max_length="40" name="x_1886833_chromate_test_table" type="collection">
+        <element label="Assigned to" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Short description" max_length="100" name="short_description" type="string"/>
+        <element choice="1" label="Priority" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="0" value="High"/>
+                <element inactive_on_update="false" label="Low" sequence="2" value="Low"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="Medium"/>
+            </choice>
+        </element>
+        <element label="Description" max_length="1000" name="description" type="string"/>
+        <element label="Number" max_length="30" name="number" type="integer"/>
+        <element label="Requester" max_length="32" name="requester" reference="sys_user" type="reference"/>
+        <element label="Assignment group" max_length="32" name="assignment_group" reference="sys_user_group" type="reference"/>
+        <element label="First reported on" max_length="40" name="first_reported_on" type="glide_date_time"/>
+        <element choice="1" label="Contact type" max_length="40" name="contact_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Phone" sequence="0" value="Phone"/>
+                <element inactive_on_update="false" label="Email" sequence="1" value="Email"/>
+                <element inactive_on_update="false" label="Walk-in" sequence="2" value="Walk-in"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="assignment_group"/>
+        </index>
+        <index name="index3">
+            <element name="requester"/>
+        </index>
+    </element>
+</database>

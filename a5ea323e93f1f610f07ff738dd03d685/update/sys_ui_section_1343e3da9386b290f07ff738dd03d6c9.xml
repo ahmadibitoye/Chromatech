@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Dates" section_id="1343e3da9386b290f07ff738dd03d6c9" sys_domain="global" table="x_1886833_chromate_chromatech_sold_products" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>date_sold_on</element>
+            <position>0</position>
+            <sys_created_by>ada.okoye</sys_created_by>
+            <sys_created_on>2025-12-28 19:26:10</sys_created_on>
+            <sys_id>fb4327da9386b290f07ff738dd03d699</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Dates" display_value="Dates" name="x_1886833_chromate_chromatech_sold_products" sys_domain="global" view="Default view">1343e3da9386b290f07ff738dd03d6c9</sys_ui_section>
+            <sys_updated_by>ada.okoye</sys_updated_by>
+            <sys_updated_on>2025-12-28 19:26:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>warranty_extending_date</element>
+            <position>1</position>
+            <sys_created_by>ada.okoye</sys_created_by>
+            <sys_created_on>2025-12-28 19:26:10</sys_created_on>
+            <sys_id>b74327da9386b290f07ff738dd03d69a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Dates" display_value="Dates" name="x_1886833_chromate_chromatech_sold_products" sys_domain="global" view="Default view">1343e3da9386b290f07ff738dd03d6c9</sys_ui_section>
+            <sys_updated_by>ada.okoye</sys_updated_by>
+            <sys_updated_on>2025-12-28 19:26:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>ada.okoye</sys_created_by>
+            <sys_created_on>2025-12-28 19:26:10</sys_created_on>
+            <sys_id>734327da9386b290f07ff738dd03d69b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Dates" display_value="Dates" name="x_1886833_chromate_chromatech_sold_products" sys_domain="global" view="Default view">1343e3da9386b290f07ff738dd03d6c9</sys_ui_section>
+            <sys_updated_by>ada.okoye</sys_updated_by>
+            <sys_updated_on>2025-12-28 19:26:10</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>manufacturing_date</element>
+            <position>3</position>
+            <sys_created_by>ada.okoye</sys_created_by>
+            <sys_created_on>2025-12-28 19:26:10</sys_created_on>
+            <sys_id>3f4327da9386b290f07ff738dd03d69b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Dates" display_value="Dates" name="x_1886833_chromate_chromatech_sold_products" sys_domain="global" view="Default view">1343e3da9386b290f07ff738dd03d6c9</sys_ui_section>
+            <sys_updated_by>ada.okoye</sys_updated_by>
+            <sys_updated_on>2025-12-28 19:26:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>warranty_expiring_at</element>
+            <position>4</position>
+            <sys_created_by>ada.okoye</sys_created_by>
+            <sys_created_on>2025-12-28 19:26:10</sys_created_on>
+            <sys_id>f74327da9386b290f07ff738dd03d69c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Dates" display_value="Dates" name="x_1886833_chromate_chromatech_sold_products" sys_domain="global" view="Default view">1343e3da9386b290f07ff738dd03d6c9</sys_ui_section>
+            <sys_updated_by>ada.okoye</sys_updated_by>
+            <sys_updated_on>2025-12-28 19:26:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Dates</caption>
+            <header>false</header>
+            <name>x_1886833_chromate_chromatech_sold_products</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>ada.okoye</sys_created_by>
+            <sys_created_on>2025-12-28 19:26:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1343e3da9386b290f07ff738dd03d6c9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1886833_chromate_chromatech_sold_products</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+            <sys_update_name>sys_ui_section_1343e3da9386b290f07ff738dd03d6c9</sys_update_name>
+            <sys_updated_by>ada.okoye</sys_updated_by>
+            <sys_updated_on>2025-12-28 19:26:09</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1886833_chromate_chromatech_sold_products.warranty_extending_date</name>
+        <operation display_value="list_edit">54f535270a0a0b8c007c67009ab2bdc0</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>ahmad.ibitoye</sys_created_by>
+        <sys_created_on>2026-01-11 00:01:01</sys_created_on>
+        <sys_id>876e5f2693d63210f07ff738dd03d6af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1886833_chromate_chromatech_sold_products.warranty_extending_date</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>sys_security_acl_876e5f2693d63210f07ff738dd03d6af</sys_update_name>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-01-11 00:01:01</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</application>
+        <file_path/>
+        <instance_id>ae0b2cc02b93e2142fdcfcd2ce91bf59</instance_id>
+        <instance_name>dev353628</instance_name>
+        <name>sys_security_acl_876e5f2693d63210f07ff738dd03d6af</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>x_1886833_chromate_chromatech_sold_products.warranty_extending_date</name><operation display_value="list_edit">54f535270a0a0b8c007c67009ab2bdc0</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>ahmad.ibitoye</sys_created_by><sys_created_on>2026-01-11 00:01:01</sys_created_on><sys_id>876e5f2693d63210f07ff738dd03d6af</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1886833_chromate_chromatech_sold_products.warranty_extending_date</sys_name><sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package><sys_policy/><sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope><sys_update_name>sys_security_acl_876e5f2693d63210f07ff738dd03d6af</sys_update_name><sys_updated_by>ahmad.ibitoye</sys_updated_by><sys_updated_on>2026-01-11 00:01:01</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>-493375391</payload_hash>
+        <record_name>x_1886833_chromate_chromatech_sold_products.warranty_extending_date</record_name>
+        <reverted_from/>
+        <source>76418251931e3ad0f07ff738dd03d653</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>ahmad.ibitoye</sys_created_by>
+        <sys_created_on>2026-01-11 00:01:01</sys_created_on>
+        <sys_id>20ee1f6693d63210f07ff738dd03d6ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19baa5b31740000001</sys_recorded_at>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-01-11 00:01:01</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>ecee1f66e2d63210928fccb221e2e5ab</update_guid>
+        <update_guid_history>ecee1f66e2d63210928fccb221e2e5ab:-493375391</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>ahmad.ibitoye</sys_created_by>
+        <sys_created_on>2026-01-11 00:01:21</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>164d16e12be84b6ea8ebb45c87dae2d1</sys_id>
+        <sys_metadata>876e5f2693d63210f07ff738dd03d6af</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1886833_chromate_chromatech_sold_products.warranty_extending_date</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_parent display_value="Warranty Extending Date">33672ece93023290f07ff738dd03d608</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_scope_delete display_value="">632196e0a42a40e09fb31b4e8390b124</sys_scope_delete>
+        <sys_update_name>sys_security_acl_876e5f2693d63210f07ff738dd03d6af</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_876e5f2693d63210f07ff738dd03d6af">20ee1f6693d63210f07ff738dd03d6ad</sys_update_version>
+        <sys_updated_by>ahmad.ibitoye</sys_updated_by>
+        <sys_updated_on>2026-01-11 00:01:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

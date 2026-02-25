@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">ace17861bc7032108bb2f58e8d11a1fb</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>akinroyebi.ayomide</sys_created_by>
+        <sys_created_on>2025-12-26 19:42:23</sys_created_on>
+        <sys_id>a9d39d75930a7e50f07ff738dd03d69e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_updated_by>akinroyebi.ayomide</sys_updated_by>
+        <sys_updated_on>2025-12-26 19:42:23</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

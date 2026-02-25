@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>product</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>akinroyebi.ayomide</sys_created_by>
+        <sys_created_on>2026-01-06 21:41:47</sys_created_on>
+        <sys_id>61981a1593de3ad0f07ff738dd03d6cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>product</sys_name>
+        <sys_package display_value="ChromaTech Services" source="x_1886833_chromate">a5ea323e93f1f610f07ff738dd03d685</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ChromaTech Services">a5ea323e93f1f610f07ff738dd03d685</sys_scope>
+        <sys_update_name>sys_ui_policy_action_61981a1593de3ad0f07ff738dd03d6cd</sys_update_name>
+        <sys_updated_by>akinroyebi.ayomide</sys_updated_by>
+        <sys_updated_on>2026-01-06 21:41:47</sys_updated_on>
+        <table>x_1886833_chromate_chromatech_customer_queries</table>
+        <ui_policy display_value="Ensure the ‘Product’ field is not empty for any new issue creation.">9358121593de3ad0f07ff738dd03d6eb</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=61981a1593de3ad0f07ff738dd03d6cd"/>
+</record_update>
